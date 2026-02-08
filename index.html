@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Happy 18th Birthday ❤️</title>
+
+<link rel="stylesheet" href="style.css">
+
+<!-- Typed animation -->
+<script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+
+<!-- Confetti -->
+<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+
+</head>
+
+<body>
+
+<!-- ENTRY SCREEN -->
+<div id="intro">
+<h1 id="typing"></h1>
+<button onclick="start()">Start Your 18th Chapter ❤️</button>
+</div>
+
+<!-- MAIN STORY -->
+<div id="main" style="display:none;">
+
+<section class="section">
+<h2>🌙 Initiation</h2>
+<p>Remember how fate connected us with that telegram bot...</p>
+<p>It could be anyone but I met you! And I got such a good friend in the form of you!</p>
+</section>
+
+<section class="section">
+<h2>❤️ Continuation</h2>
+<p>It's been almost a year since we started this journey together, and every moment has been special.</p>
+</section>
+
+<section class="section">
+<h2>✨ Where life takes...</h2>
+<p>Don't know where life and our duties will take us...But I know one thing for sure, I will never be able to forget you.</p>
+</section>
+
+<h2>18 Reasons I Love You</h2>
+
+<div id="reasons"></div>
+
+<button id="finalBtn" onclick="final()">Birthday Surprise 🎁</button>
+
+</div>
+
+<!-- FINAL SCREEN -->
+<div id="final" style="display:none;">
+<h1>Happy 18th Birthday, Radhika ❤️</h1>
+<p>Meri jaan, you are becoming an amazing woman and I'm lucky to walk beside you.</p>
+<p>Your beloved ~ Jatish Narula</p>
+</div>
+
+<script src="script.js"></script>
+
+<!-- POPUP MODAL -->
+<div id="popup" class="popup">
+
+  <div class="popup-content">
+
+    <button class="backBtn" onclick="closePopup()">← Back</button>
+
+    <h2>Love you because...</h2>
+    <p id="popupText"></p>
+
+  </div>
+
+</div>
+
+
+
+</body>
+</html>
